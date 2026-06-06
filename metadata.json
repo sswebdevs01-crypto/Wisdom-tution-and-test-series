@@ -1,0 +1,6 @@
+{
+  "name": "Wisdom Tuition & Test Series",
+  "description": "Premium Tuition & Test Series coaching institute in Powai, Mumbai. Offering school tuition (5th-10th SSC/CBSE), personalized learning, test series, and high-quality coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
